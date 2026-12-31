@@ -1,0 +1,25 @@
+{
+  "projectId": "74049755",
+  "functions": {
+    "admin": {
+      "hasChanged": false,
+      "hash": "2cd060885728bdfd5f972d5114b66dee7f5ec44f9dff71f412f723a6ccea7236"
+    },
+    "admin-setup": {
+      "hasChanged": false,
+      "hash": "ee17e92af36971c26680b7493bbd233a563e20a94f8721edff63338297794446"
+    },
+    "checkout": {
+      "hasChanged": false,
+      "hash": "3d818ec04f250b2afd8ea871b01b9219ed775d2c7226d03500e668187063fea5"
+    },
+    "mailer": {
+      "hasChanged": false,
+      "hash": "2422d25b50003224e7e524bfa9c39289d59ff1437a01dc47a02916ccbf3a27ca"
+    },
+    "storefront": {
+      "hasChanged": false,
+      "hash": "4c7999e6c5b03aa392424943eb0e4fca38e5113d4bae0f696e488f8636b16f11"
+    }
+  }
+}
